@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>テンポスト｜店舗の集客・運用代行</title>
+<meta name="description" content="テンポストは、店舗向けにGoogleマップ運用代行（MEO）・求人まわり月額代行・投稿文作成・ホームページ制作を行うサービスです。料金をすべて公開し、メール・チャットのみで対応します。">
+<style>
+  :root{
+    --ink:#2b2f33;
+    --sub:#5c646b;
+    --line:#e3e7ea;
+    --accent:#2f6f5e;
+    --accent-soft:#eef5f2;
+    --bg:#ffffff;
+    --bg-soft:#f7f9f8;
+    --radius:10px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",YuGothic,Meiryo,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-text-size-adjust:100%;
+  }
+  a{color:var(--accent);}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px;}
+
+  /* ヘッダー */
+  header{
+    border-bottom:1px solid var(--line);
+    background:var(--bg);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 0;gap:12px;flex-wrap:wrap;
+  }
+  .logo{font-size:22px;font-weight:700;letter-spacing:.04em;}
+  .logo small{display:block;font-size:12px;font-weight:400;color:var(--sub);letter-spacing:.02em;}
+  .header-cta{
+    display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;
+  }
+
+  /* ヒーロー */
+  .hero{padding:48px 0 40px;background:var(--bg-soft);border-bottom:1px solid var(--line);}
+  .hero h1{font-size:28px;line-height:1.5;margin:0 0 16px;}
+  .hero p{color:var(--sub);margin:0 0 24px;max-width:640px;}
+  .hero .points{list-style:none;margin:0 0 28px;padding:0;}
+  .hero .points li{padding-left:1.4em;position:relative;margin-bottom:6px;}
+  .hero .points li::before{content:"—";position:absolute;left:0;color:var(--accent);font-weight:700;}
+  .btn{
+    display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;
+  }
+  .btn-sub{display:block;margin-top:10px;font-size:13px;color:var(--sub);}
+
+  /* セクション共通 */
+  section{padding:48px 0;}
+  section + section{border-top:1px solid var(--line);}
+  h2{font-size:22px;margin:0 0 8px;line-height:1.5;}
+  .sec-lead{color:var(--sub);margin:0 0 28px;}
+
+  /* サービスカード */
+  .card{
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;margin-bottom:24px;background:var(--bg);
+  }
+  .card h3{font-size:19px;margin:0 0 4px;}
+  .price{font-size:24px;font-weight:700;color:var(--accent);margin:8px 0 4px;}
+  .price small{font-size:14px;font-weight:400;color:var(--sub);}
+  .price-note{font-size:14px;color:var(--sub);margin:0 0 16px;}
+  .card ul{margin:0 0 16px;padding-left:1.2em;}
+  .card ul li{margin-bottom:4px;}
+  .honest{
+    background:var(--accent-soft);border-radius:8px;padding:14px 16px;
+    font-size:14px;margin:0;
+  }
+  .honest strong{color:var(--accent);}
+
+  /* 運営者情報 */
+  table.info{width:100%;border-collapse:collapse;}
+  table.info th,table.info td{
+    text-align:left;vertical-align:top;padding:12px 8px;
+    border-bottom:1px solid var(--line);font-size:15px;
+  }
+  table.info th{width:9em;color:var(--sub);font-weight:600;white-space:nowrap;}
+
+  /* FAQ */
+  .faq-item{border-bottom:1px solid var(--line);padding:18px 0;}
+  .faq-item:first-of-type{padding-top:4px;}
+  .faq-q{font-weight:700;margin:0 0 6px;}
+  .faq-q::before{content:"Q. ";color:var(--accent);}
+  .faq-a{margin:0;color:var(--sub);}
+  .faq-a::before{content:"A. ";font-weight:700;color:var(--ink);}
+
+  /* お問い合わせ */
+  .contact{background:var(--bg-soft);border-top:1px solid var(--line);text-align:center;}
+  .contact p{color:var(--sub);max-width:560px;margin:0 auto 24px;}
+
+  /* フッター */
+  footer{border-top:1px solid var(--line);padding:28px 0 36px;font-size:13px;color:var(--sub);}
+  footer .fnav{margin-bottom:10px;}
+  footer .fnav a{margin-right:16px;text-decoration:none;}
+
+  @media (max-width:600px){
+    .hero{padding:36px 0 32px;}
+    .hero h1{font-size:23px;}
+    section{padding:36px 0;}
+    .card{padding:20px;}
+    .price{font-size:21px;}
+    table.info th{width:6.5em;white-space:normal;}
+    .header-cta{padding:8px 14px;font-size:13px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <div class="logo">テンポスト<small>店舗の集客・運用代行</small></div>
+    <a class="header-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfQAZ_XDHIT2bUoYKurBd_ymGhHkFETVY5yNF4OtDwsNKXiZQ/viewform" target="_blank" rel="noopener">無料チャット相談</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Googleマップと求人の「続ける作業」を、<br>月額固定で代行します。</h1>
+    <p>テンポストは、小規模店舗・事業者向けの運用代行サービスです。大切なのは派手な施策ではなく、投稿・口コミ返信・求人原稿といった地味な作業を毎月きちんと続けること。その「続ける作業」をお引き受けします。</p>
+    <ul class="points">
+      <li>料金はすべてこのページに公開しています。見積もり後の追加請求はありません</li>
+      <li>最低契約期間なし。月単位で解約できます</li>
+      <li>対応はメール・チャットのみ。作業内容と数値は毎月レポートでご報告します</li>
+    </ul>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQAZ_XDHIT2bUoYKurBd_ymGhHkFETVY5yNF4OtDwsNKXiZQ/viewform" target="_blank" rel="noopener">無料チャット相談に申し込む</a>
+    <span class="btn-sub">相談は無料です。相談したからといって契約をお願いすることはありません。</span>
+  </div>
+</div>
+
+<section id="service">
+  <div class="wrap">
+    <h2>サービスと料金</h2>
+    <p class="sec-lead">表示価格はすべて税別です。プラン内容に含まれない作業を勝手に追加請求することはありません。</p>
+
+    <div class="card">
+      <h3>Googleマップ運用代行（MEO）</h3>
+      <p class="price">月額 40,000円<small>（税別）</small></p>
+      <p class="price-note">初月モニター価格 20,000円（税別）をご用意しています。まずは1ヶ月だけ試せます。</p>
+      <ul>
+        <li>Googleビジネスプロフィールの最適化（初月に実施）</li>
+        <li>最新情報の投稿：月4〜8本</li>
+        <li>口コミへの返信：月10件まで</li>
+        <li>写真の差し替え：月4枚まで</li>
+        <li>月次レポート（実施した作業と数値のご報告）</li>
+      </ul>
+      <p class="honest"><strong>正直にお伝えすること：</strong>検索順位の保証はいたしません。順位はGoogleの仕組みで決まるため、保証できるものではないからです。代わりに、実施した作業内容と数値の変化を毎月レポートでそのままご報告します。最低契約期間はなく、月単位で解約できます。</p>
+    </div>
+
+    <div class="card">
+      <h3>求人まわり月額代行</h3>
+      <p class="price">月額 50,000円<small>（税別）</small></p>
+      <p class="price-note">求人原稿の作成から求人媒体の運用調整まで、求人まわりの実務をまとめて代行します。</p>
+      <ul>
+        <li>求人原稿の作成：月2本まで</li>
+        <li>Indeed運用の調整：週1回</li>
+        <li>月次レポート（掲載状況と数値のご報告）</li>
+        <li>応募者対応に使える定型文の作成支援</li>
+      </ul>
+      <p class="honest"><strong>正直にお伝えすること：</strong>応募数の保証はいたしません。また、求人広告費は本プランには含まれず、貴社から求人媒体へ直接お支払いいただきます（当方で広告費をお預かりすることはありません）。最低契約期間はなく、月単位で解約できます。</p>
+    </div>
+
+    <div class="card">
+      <h3>投稿文作成・ホームページ制作</h3>
+      <p class="price">ホームページ制作 基本プラン 50,000円<small>〜（税別）</small></p>
+      <ul>
+        <li>Instagram投稿文の作成代行（お店の情報・メニューをもとに文章を作成します）</li>
+        <li>店舗ホームページの制作（1ページ完結の基本プラン 50,000円〜／ページ数・内容によりお見積もり）</li>
+      </ul>
+      <p class="honest">制作サンプルをご用意しています。文章とページの仕上がりの雰囲気をご確認ください。<br>
+      <a href="https://tenpost-official.github.io/salon-sora/" target="_blank" rel="noopener">制作サンプル：美容室のホームページ →</a></p>
+    </div>
+
+    <p>制作会社・コンサルティング会社様からの<strong>提携・下請けのご相談</strong>も承っています。上記メニューの一部作業の代行など、お気軽にご相談ください。</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>運営者情報</h2>
+    <p class="sec-lead">小さな事業者です。だからこそ、担当者が変わることはありません。</p>
+    <table class="info">
+      <tr><th>運営</th><td>テンポスト</td></tr>
+      <tr><th>担当</th><td>岡田</td></tr>
+      <tr><th>所在地</th><td>静岡県（住所は、ご請求があった場合、遅滞なく開示いたします）</td></tr>
+      <tr><th>連絡先</th><td><a href="mailto:tenpost.official@gmail.com">tenpost.official@gmail.com</a></td></tr>
+      <tr><th>対応方法</th><td>メール・チャットのみ</td></tr>
+    </table>
+    <p style="color:var(--sub);font-size:15px;">
+      テンポストは、電話対応・訪問対応を行っていません。すべてのご相談・ご連絡はメールまたはチャットで承ります。
+      これは、対応履歴を文章で正確に残し、言った・言わないの行き違いをなくすため、そして小さな体制でも作業時間を確保するための方針です。
+      ご不便をおかけする面もあるかと思いますが、その分、返信は原則24時間以内に、作業のご報告は毎月レポートで、丁寧に行うことをお約束します。
+    </p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+
+    <div class="faq-item">
+      <p class="faq-q">支払い方法は何がありますか？</p>
+      <p class="faq-a">銀行振込のみです。月額プランは月ごとのお支払いです。振込先口座はご契約時にご案内します。</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">契約期間の縛りはありますか？解約はできますか？</p>
+      <p class="faq-a">最低契約期間はありません。月額プランはいずれも月単位で解約できます。解約のご連絡をいただいた月の末日で終了し、翌月分の請求は発生しません。</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">成果は保証されますか？</p>
+      <p class="faq-a">検索順位や応募数といった成果の保証はいたしません。これらは当方だけで決められるものではないため、保証と謳うことは誠実ではないと考えています。代わりに、実施した作業内容と数値の変化を毎月レポートでご報告しますので、継続するかどうかはその内容を見てご判断いただけます。</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">相談や打ち合わせはどうやって行いますか？</p>
+      <p class="faq-a">メール・チャットのみです。電話・ビデオ通話・訪問での打ち合わせは行っていません。まずは無料チャット相談フォームからご連絡ください。原則24時間以内に返信いたします。</p>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-q">料金以外に費用はかかりますか？</p>
+      <p class="faq-a">月額プランについては、表示料金以外の費用はかかりません。ただし求人まわり月額代行における求人広告費は、貴社から求人媒体へ直接お支払いいただくものです（当方でお預かりすることはありません）。</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>お問い合わせ</h2>
+    <p>ご相談は無料です。「何から始めればいいか分からない」という段階でも構いません。フォームからご連絡いただければ、原則24時間以内にメールで返信いたします。</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfQAZ_XDHIT2bUoYKurBd_ymGhHkFETVY5yNF4OtDwsNKXiZQ/viewform" target="_blank" rel="noopener">無料チャット相談フォームを開く</a>
+    <span class="btn-sub">メールでのご連絡は tenpost.official@gmail.com へ</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fnav">
+      <a href="#service">サービスと料金</a>
+      <a href="#about">運営者情報</a>
+      <a href="#faq">よくある質問</a>
+      <a href="#contact">お問い合わせ</a>
+    </div>
+    <div>© テンポスト</div>
+  </div>
+</footer>
+
+</body>
+</html>
